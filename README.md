@@ -4,7 +4,7 @@
 ![Python 3.10+](https://img.shields.io/badge/Python-S%C4%B1f%C4%B1r%20Web%20Ba%C4%9F%C4%B1ml%C4%B1l%C4%B1%C4%9F%C4%B1-3776AB.svg)
 ![Çıktı: SigMF](https://img.shields.io/badge/D%C4%B1%C5%9Fa%20Aktar%C4%B1m-SigMF%20cf32__le-009E73.svg)
 
-Donanım kusurlarını (**Saleh PA sıkıştırma ve AM/PM faz kayması, I/Q genlik/faz dengesizliği, LO DC sızıntısı, faz gürültüsü, darbe başı geçici rejim aşımı/çınlaması ve UMOP frekans çökmesi**) tarayıcı üzerinden gerçek zamanlı değiştirerek **takımyıldız diyagramı, güç spektrumu (ACPR), geçici rejim zarfı ve canlı SEI sınıflandırma olasılıklarını** izleyebileceğiniz açık kaynak web laboratuvarıdır.
+Donanım kusurlarını (**PA sıkıştırma ve AM/PM faz kayması, I/Q genlik/faz dengesizliği, LO DC sızıntısı, faz gürültüsü, darbe başı geçici rejim aşımı/çınlaması ve UMOP frekans çökmesi**) tarayıcı üzerinden gerçek zamanlı değiştirerek **takımyıldız diyagramı, güç spektrumu (ACPR), geçici rejim zarfı ve canlı SEI sınıflandırma olasılıklarını** izleyebileceğiniz açık kaynak web laboratuvarıdır.
 
 > **Sıfır Harici Web Çatısı Bağımlılığı:** Ekstra hiçbir web paketi (`flask`, `fastapi` vb.) kurmanıza gerek kalmadan doğrudan Python standart kütüphanesindeki `ThreadingHTTPServer` ve çevrimdışı çalışan HTML5 Canvas arayüzü ile anında çalışır!
 
