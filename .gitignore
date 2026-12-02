@@ -5,3 +5,8 @@ __pycache__/
 venv/
 .DS_Store
 Thumbs.db
+*.pyc
+build-rt/
+build/
+*.dll
+*.exe
